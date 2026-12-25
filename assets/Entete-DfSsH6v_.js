@@ -1,0 +1,1 @@
+import{n}from"./Pixel-CfXGXcKG.js";import{t}from"./react-CqYKDN6O.js";var e=t();function r({icone:t,titre:r,teinte:i,children:a,onglets:o}){return e.jsxs(`header`,{className:`entete-page`,style:{"--teinte":i},children:[e.jsx(`span`,{className:`medaillon`,children:e.jsx(n,{nom:t})}),e.jsxs(`div`,{children:[e.jsx(`h1`,{children:r}),a]}),o]})}export{r as t};
